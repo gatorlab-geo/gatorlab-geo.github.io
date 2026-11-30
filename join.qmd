@@ -62,8 +62,9 @@ The GATOR Lab is seeking a **PhD student for a 4-year Graduate Research Assistan
 
 *We also welcome original, well-motivated research proposals from well-qualified candidates whose interests align with our core pillars. To be considered, you will need to articulate what you will bring to the table and why you want to work with us.*
 
-### Assistantship Details & Resources
+### Assistantship Details, Requirements & Resources
 
+- **Requirements:** A Master's degree (MS/MA or equivalent) in Geography, GIScience, Geomatics, Computer Science, Data Science, or a related field is required. **Applicants without a Master's degree are not considered for a PhD research assistantship.**
 - **Assistantship Package:** 4-year research assistantship including an annual stipend, full tuition waiver, and health insurance.
 - **Compute & Mentorship:** Access to our dedicated in-lab GPU workstation, **HiPerGator**, and close personal mentorship in a collaborative environment.
 - **Location:** Based at the [Fort Lauderdale Research and Education Center](https://flrec.ifas.ufl.edu) (near Miami). Students may be based in Gainesville, FL during their first year to complete coursework.

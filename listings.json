@@ -1,19 +1,5 @@
 [
   {
-    "listing": "/people.html",
-    "items": [
-      "/people/levente-juhasz.html",
-      "/people/students/patrick_davenport.html",
-      "/people/students/ashley_throm.html",
-      "/people/students/amelia_keefe.html",
-      "/people/students/incoming_phd_spring.html",
-      "/people/students/template.html",
-      "/people/collaborators/wencong_cui.html",
-      "/people/alumni/corcino.html",
-      "/people/alumni/michael_floreal.html"
-    ]
-  },
-  {
     "listing": "/posts.html",
     "items": [
       "/posts/papers_accepted_aug2026/index.html",
@@ -21,8 +7,8 @@
       "/posts/ijgi_young_investigator_award/index.html",
       "/posts/local_events_april_2026/index.html",
       "/posts/tgis_top_cited/index.html",
-      "/posts/ijgi_editor/index.html",
       "/posts/asu_geoai_workshop/index.html",
+      "/posts/ijgi_editor/index.html",
       "/posts/journal_dashboard/index.html",
       "/posts/welcome/index.html"
     ]
@@ -39,6 +25,20 @@
       "/posts/ijgi_editor/index.html",
       "/posts/journal_dashboard/index.html",
       "/posts/welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/people.html",
+    "items": [
+      "/people/levente-juhasz.html",
+      "/people/students/patrick_davenport.html",
+      "/people/students/ashley_throm.html",
+      "/people/students/amelia_keefe.html",
+      "/people/students/incoming_phd_spring.html",
+      "/people/students/template.html",
+      "/people/collaborators/wencong_cui.html",
+      "/people/alumni/corcino.html",
+      "/people/alumni/michael_floreal.html"
     ]
   }
 ]

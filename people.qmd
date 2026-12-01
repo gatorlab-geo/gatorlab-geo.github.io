@@ -13,10 +13,15 @@ listing:
 
   - id: lab-members
     contents: 
+      # Postdocs
+      # Graduate Research Assistants
       - "people/students/patrick_davenport.qmd"
+      - "people/students/bayi_li.qmd"
+      # MS Students
       - "people/students/ashley_throm.qmd"
+      # Undergraduate Interns
       - "people/students/amelia_keefe.qmd"
-      - "people/students/incoming_phd_spring.qmd"
+      # Open Positions
       - "people/students/template.qmd"
     sort: false
     type: grid

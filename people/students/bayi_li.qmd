@@ -1,0 +1,25 @@
+---
+title: "Bayi Li"
+subtitle: "Graduate Research Assistant"
+image: "/files/images/gator-logo-square.png"
+started: "Spring 2027"
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/BayiLi081
+---
+
+## Biography
+
+Bayi Li is an incoming PhD student in Geomatics at the University of Florida. He received his MSc from the University of Edinburgh in 2021 and subsequently worked as a researcher and lecturer in Singapore. His research background spans urban analytics, human mobility, and geospatial data science, with a particular focus on cities in Southeast Asia. He is interested in bridging computational innovation with real-world urban and environmental challenges, particularly through the development of scalable, efficient, and reproducible methods for analysing large-scale geospatial data.
+
+## Research Interests
+
+His research focuses on scalable geospatial data science and the development of computational methods to address urban and environmental challenges.
+
+- **GeoAI**: Developing and optimising geospatial artificial intelligence models for large-scale spatial data analysis and environmental applications.
+- **Geospatial Data Science**: Investigating spatial data management, Discrete Global Grid Systems (DGGS), and scalable computational methods for integrating and analysing large-scale geospatial datasets.
+- **Urban and Climate Resilience**: Applying geospatial technologies to urban planning, coastal flood assessment, and climate adaptation.
+- **Open Geospatial Science**: Developing open-source geospatial software, interactive mapping tools, and reproducible research workflows to support research and public decision-making.

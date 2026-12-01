@@ -343,18 +343,25 @@
     "text": "Outside of Research\nI enjoy the outdoors and endurance sports. My favorite activities are road cycling, obstacle course racing, and more recently ultra running."
   },
   {
-    "objectID": "people/students/incoming_phd_spring.html",
-    "href": "people/students/incoming_phd_spring.html",
-    "title": "TBD",
+    "objectID": "people/students/bayi_li.html",
+    "href": "people/students/bayi_li.html",
+    "title": "Bayi Li",
     "section": "",
-    "text": "This incoming graduate student will be joining the GATOR Lab in Spring 2027."
+    "text": "Bayi Li is an incoming PhD student in Geomatics at the University of Florida. He received his MSc from the University of Edinburgh in 2021 and subsequently worked as a researcher and lecturer in Singapore. His research background spans urban analytics, human mobility, and geospatial data science, with a particular focus on cities in Southeast Asia. He is interested in bridging computational innovation with real-world urban and environmental challenges, particularly through the development of scalable, efficient, and reproducible methods for analysing large-scale geospatial data."
   },
   {
-    "objectID": "people/students/incoming_phd_spring.html#biography",
-    "href": "people/students/incoming_phd_spring.html#biography",
-    "title": "TBD",
+    "objectID": "people/students/bayi_li.html#biography",
+    "href": "people/students/bayi_li.html#biography",
+    "title": "Bayi Li",
     "section": "",
-    "text": "This incoming graduate student will be joining the GATOR Lab in Spring 2027."
+    "text": "Bayi Li is an incoming PhD student in Geomatics at the University of Florida. He received his MSc from the University of Edinburgh in 2021 and subsequently worked as a researcher and lecturer in Singapore. His research background spans urban analytics, human mobility, and geospatial data science, with a particular focus on cities in Southeast Asia. He is interested in bridging computational innovation with real-world urban and environmental challenges, particularly through the development of scalable, efficient, and reproducible methods for analysing large-scale geospatial data."
+  },
+  {
+    "objectID": "people/students/bayi_li.html#research-interests",
+    "href": "people/students/bayi_li.html#research-interests",
+    "title": "Bayi Li",
+    "section": "Research Interests",
+    "text": "Research Interests\nHis research focuses on scalable geospatial data science and the development of computational methods to address urban and environmental challenges.\n\nGeoAI: Developing and optimising geospatial artificial intelligence models for large-scale spatial data analysis and environmental applications.\nGeospatial Data Science: Investigating spatial data management, Discrete Global Grid Systems (DGGS), and scalable computational methods for integrating and analysing large-scale geospatial datasets.\nUrban and Climate Resilience: Applying geospatial technologies to urban planning, coastal flood assessment, and climate adaptation.\nOpen Geospatial Science: Developing open-source geospatial software, interactive mapping tools, and reproducible research workflows to support research and public decision-making."
   },
   {
     "objectID": "people/students/patrick_davenport.html",
@@ -613,7 +620,7 @@
     "href": "people.html#lab-members",
     "title": "People",
     "section": "Lab Members",
-    "text": "Lab Members\n\n\n\n\n\n\n\n\n\n\nPatrick Davenport\n\n\nGraduate Research Assistant\n\n\n\n\n\n\n\n\n\n\n\n\nAshley Throm\n\n\nMS Student\n\n\n\n\n\n\n\n\n\n\n\n\nAmelia Keefe\n\n\nUndergraduate Intern\n\n\n\n\n\n\n\n\n\n\n\n\nTBD\n\n\nGraduate Research Assistant\n\n\n\n\n\n\n\n\n\n\n\n\nFuture Lab Member\n\n\nPostdoc & PhD Openings\n\n\n\n\n\nNo matching items\n\nOur lab is growing! We have open positions for a Postdoctoral Associate in DGGS (Flyer PDF) and a Funded PhD Student for Fall 2027 (Flyer PDF) — see our Join the Lab page for details."
+    "text": "Lab Members\n\n\n\n\n\n\n\n\n\n\nPatrick Davenport\n\n\nGraduate Research Assistant\n\n\n\n\n\n\n\n\n\n\n\n\nBayi Li\n\n\nGraduate Research Assistant\n\n\n\n\n\n\n\n\n\n\n\n\nAshley Throm\n\n\nMS Student\n\n\n\n\n\n\n\n\n\n\n\n\nAmelia Keefe\n\n\nUndergraduate Intern\n\n\n\n\n\n\n\n\n\n\n\n\nFuture Lab Member\n\n\nPostdoc & PhD Openings\n\n\n\n\n\nNo matching items\n\nOur lab is growing! We have open positions for a Postdoctoral Associate in DGGS (Flyer PDF) and a Funded PhD Student for Fall 2027 (Flyer PDF) — see our Join the Lab page for details."
   },
   {
     "objectID": "people.html#collaborators",

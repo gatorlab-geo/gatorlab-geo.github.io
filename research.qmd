@@ -8,6 +8,14 @@ Research in the GATOR Lab is supported by competitive grants and industry partne
 
 ## Projects & Research Support
 
+### 2027
+
+* **Application of the On-Line Geospatial Tool Future Shorelines in Guana Tolomato Matanzas National Estuarine Research Reserve to Enhance Resilience of Living Shoreline Installations to Rising Sea Level** (2027–2028)  
+  **Sponsor:** U.S. Environmental Protection Agency  
+  **Support:** ~$96K
+
+  Expands and enhances the [Future Shorelines](https://futureshorelines.fiu.edu/) geospatial tool for the Guana Tolomato Matanzas (GTM) National Estuarine Research Reserve, integrating additional data attributes—such as bathymetry, seagrass, and alternative Sea-Level Rise Scenarios (SLRS)—to support the design and permitting of nature-based solutions (NbS) like living shorelines.
+
 ### 2026
 
 * **Geographic Expansion and Improvements of the Future Shorelines Tool** (2026–2028)  

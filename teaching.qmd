@@ -1,9 +1,16 @@
 ---
 title: "Teaching"
+toc: false
 ---
 
-## Courses
+## Courses at the University of Florida
 
-### University of Florida
+### Spring 2027
 
-*Coming soon...*
+* **SUR 4934: Geospatial Data Science for Geomatics** (3 credits; undergraduate) · [Course Flyer (PDF)](/files/SUR4934_Spring2027_flyer.pdf)
+
+  Bridges introductory GIS and statistics with applied geospatial data science. Students learn to build reproducible Python workflows to acquire, manage, analyze, and visualize complex vector and raster datasets—covering data models, coordinate reference systems, spatial databases, exploratory spatial data analysis (ESDA), spatial statistics, spatial machine learning, and cartography across geomatics, the built environment, agriculture, and natural resources.
+
+* **FNR 6462: Foundations of Geospatial AI for Natural Resource Management** (3 credits; graduate; co-taught with [Henry Hochmair](https://ffgs.ifas.ufl.edu/faculty/hochmair-henry/))
+
+  Focuses on practical applications of artificial intelligence in geospatial analysis for natural resource management, agriculture, forestry, and marine sectors. Students gain hands-on experience with Python and GeoAI tools for spatial data preprocessing, spatial data mining, image processing, and pattern recognition, as well as generative AI for spatial data analysis and big data processing alongside ethical and societal considerations.
